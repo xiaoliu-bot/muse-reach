@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reach</string>
+    <string name="accessibility_description">让你的 Muse 看屏幕并模拟点击、滑动和输入。只在你开启操控时工作，通知栏可随时停止。付款、密码、验证码等敏感操作会交还给你。</string>
+</resources>

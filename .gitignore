@@ -1,0 +1,7 @@
+.gradle-home/
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+relay/audit.jsonl
+*.apk
